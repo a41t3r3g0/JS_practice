@@ -57,5 +57,4 @@ function displayUserInfo() {
   return `Привет, ${validName(name)}! Вам ${validateAge(age)} лет. Сейчас ${timeOfDay}. Уровень доступа: ${accessLevel}.`;
 }
 
-// Эта строка нужна, чтобы увидеть результат
 console.log(displayUserInfo());
